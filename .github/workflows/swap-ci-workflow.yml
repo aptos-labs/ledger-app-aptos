@@ -9,6 +9,9 @@ on:
       - develop
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   job_functional_tests:
     uses: LedgerHQ/app-exchange/.github/workflows/reusable_swap_functional_tests.yml@develop

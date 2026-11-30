@@ -17,6 +17,9 @@ on:
       - develop
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   build_application:
     name: Build application using the reusable workflow

@@ -11,6 +11,9 @@ on:
       - develop
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   misspell:
     name: Check misspellings

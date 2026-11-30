@@ -9,6 +9,9 @@ on:
       - develop
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   job_generate_doc:
     name: Generate project documentation

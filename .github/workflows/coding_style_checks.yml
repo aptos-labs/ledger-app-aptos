@@ -13,6 +13,9 @@ on:
       - develop
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   check_linting:
     name: Check linting using the reusable workflow

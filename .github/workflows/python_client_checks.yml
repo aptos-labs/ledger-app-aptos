@@ -13,6 +13,9 @@ on:
       - develop
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   lint:
     name: Call Ledger Python linters
