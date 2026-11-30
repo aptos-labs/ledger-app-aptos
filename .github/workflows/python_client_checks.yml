@@ -19,7 +19,7 @@ permissions:
 jobs:
   lint:
     name: Call Ledger Python linters
-    uses: LedgerHQ/ledger-app-workflows/.github/workflows/reusable_python_checks.yml@v1
+    uses: LedgerHQ/ledger-app-workflows/.github/workflows/reusable_python_checks.yml@8b31abb59fc8b2c9262439de111a0b8dce4fbdc6 # v1
     with:
       run_linter: pylint
       run_type_check: true
