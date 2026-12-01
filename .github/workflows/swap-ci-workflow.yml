@@ -9,9 +9,12 @@ on:
       - develop
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   job_functional_tests:
-    uses: LedgerHQ/app-exchange/.github/workflows/reusable_swap_functional_tests.yml@develop
+    uses: LedgerHQ/app-exchange/.github/workflows/reusable_swap_functional_tests.yml@442977e8a8bf0da2072b370ff90c17d4a47acaa5 # develop
     with:
       branch_for_aptos: ${{ github.ref }}
       test_filter: '"APT or Aptos or aptos"'
